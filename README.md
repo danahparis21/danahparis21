@@ -51,19 +51,7 @@
 
 <br />
 
-<!-- GitHub Stats -->
-<div align="center">
-  <h2>
-    <img src="https://i.imgur.com/ofTmvYf.gif" width="30" style="vertical-align:middle;" />
-    GitHub Stats
-  </h2>
 
-  <img src="https://github-readme-stats.vercel.app/api?username=danahparis21&show_icons=true&theme=tokyonight&title_color=ffb6c1&icon_color=ffb6c1" alt="GitHub stats" />
-  <br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=danahparis21&layout=compact&theme=tokyonight&title_color=ffb6c1" />
-</div>
-
-<br />
 
 <!-- Dev Quote -->
 <div align="center">
