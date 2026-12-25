@@ -33,7 +33,7 @@
   </h2>
   💌 <b>Email:</b> micadanah21@gmail.com  
   <br />
-  🌐 <b>Portfolio:</b> <a href="https://danahparis-portfolio.netlify.app/">danahparis.dev</a>  
+  🌐 <b>Portfolio:</b> <a href="https://danahparis-portfolio.vercel.app/">danahparis.dev</a>  
   <br />
   💼 <b>LinkedIn:</b> <a href="https://www.linkedin.com/in/mica-danah-paris-374a10289/">danahparis</a>  
 </div>
