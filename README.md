@@ -17,7 +17,7 @@
 
 ## 🎀 About Me
 
-I'm a BSIT student who likes taking a project from idea to working product: the interface, the backend, the database, and the testing. I'm looking for **software engineer / developer** opportunities, with a growing interest in **games**.
+I'm a BSIT student who likes taking a project from idea to working product: the interface, the backend, the database, and the testing. I'm looking for **software engineer / developer** opportunities.
 
 <div align="center">
 <picture>
