@@ -7,7 +7,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=FFB6C1&center=true&vCenter=true&width=600&lines=Web%2C+mobile+%26+desktop+developer+%F0%9F%92%BB;Building+with+applied+AI+%F0%9F%A4%96;Next+quest%3A+game+development+%F0%9F%8E%AE)](https://git.io/typing-svg)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-DanahOS-ff69b4?style=for-the-badge)](https://danahparis-portfolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Danah-ff69b4?style=for-the-badge)](https://danahparis-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-ffb6c1?style=for-the-badge)](https://www.linkedin.com/in/mica-danah-paris-374a10289/)
 [![Email](https://img.shields.io/badge/Email-Say_hi-d63384?style=for-the-badge)](mailto:micadanah21@gmail.com)
 
@@ -18,6 +18,13 @@
 ## 🎀 About Me
 
 I'm a BSIT student who likes taking a project from idea to working product: the interface, the backend, the database, and the testing. I'm looking for **software engineer / developer** opportunities, with a growing interest in **games**.
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danahparis21/danahparis21/output/snake-dark.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/danahparis21/danahparis21/output/snake.svg" alt="Snake eating my contributions"/>
+</picture>
+</div>
 
 ## 🎀 Featured Projects
 
@@ -73,10 +80,6 @@ flowchart LR
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=danahparis21&bg_color=141321&color=ffb6c1&line=ff69b4&point=ffffff&area=true&hide_border=true" alt="Activity graph"/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danahparis21/danahparis21/output/snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/danahparis21/danahparis21/output/snake.svg" alt="Snake eating my contributions"/>
-</picture>
 
 </div>
 
