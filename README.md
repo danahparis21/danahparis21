@@ -26,15 +26,6 @@ I'm a BSIT student who likes taking a project from idea to working product: the 
 </picture>
 </div>
 
-## 🎀 Featured Projects
-
-| Project | What it does | Highlights |
-|---|---|---|
-| 🤟 **[SEÑAS](https://xn--seas-hqa.tech/)** <br/> *Team project · Software Engineer* | AI-powered Filipino Sign Language learning app with real-time gesture recognition and voice guide | Laravel API, MySQL, mobile app, MediaPipe, LSTM models, load testing with JMeter |
-| 💄 **[Blessence](https://blessence.site)** | Smart beauty recommendations and e-commerce | Random Forest recommendations, face scan, virtual lipstick try-on, admin dashboard with POS |
-| ⛰️ **[LAKBAY](https://github.com/danahparis21/lakbay)** | Trail discovery and hiking management for Nasugbu, Batangas | Bookings, live GPS and group tracking, SOS alerts, role-based dashboards |
-| 📝 **[IT Passport Reviewer](https://itpassportreviewer.vercel.app)** | Interactive exam reviewer that my classmates use too | Retry-missed loop, score tracking, AI explanations with provider fallback |
-| 💧 **LAZULI** | Hydration tracker app for a smart tumbler | Expo / React Native, 3D water effects, home-screen widget |
 
 ## 🎀 Tech Stack
 
