@@ -2,7 +2,7 @@
 
 # Hi! I'm Danah! <img src="https://i.imgur.com/j7GaM0V.png" width="40" alt="Cute bunny"/>
 
-### Software Engineer · Developer · Software & Games
+### Software Engineer · Developer · Software & Applications
 *Turning ideas into aesthetic & functional ✨ apps from the Philippines 🇵🇭*
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=FFB6C1&center=true&vCenter=true&width=600&lines=Web%2C+mobile+%26+desktop+developer+%F0%9F%92%BB;Building+with+applied+AI+%F0%9F%A4%96;Next+quest%3A+game+development+%F0%9F%8E%AE)](https://git.io/typing-svg)
@@ -42,21 +42,6 @@ I'm a BSIT student who likes taking a project from idea to working product: the 
 
 </div>
 
-## 🎀 Skill Map
-
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#ffd6e7','primaryTextColor':'#5a1f3d','primaryBorderColor':'#ff69b4','lineColor':'#ff69b4'}}}%%
-flowchart LR
-    D((Danah 🎀)) --> W[Web]
-    D --> M[Mobile]
-    D --> A[Applied AI]
-    D --> Q[Quality]
-    D -.next quest.-> G[Games 🎮]
-    W --> W1[React · Next.js · Laravel]
-    M --> M1[Expo · React Native]
-    A --> A1[TensorFlow · MediaPipe · Random Forest]
-    Q --> Q1[JMeter · Postman]
-```
 
 ## 🎀 GitHub Stats
 
@@ -66,8 +51,6 @@ flowchart LR
 
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=danahparis21&theme=radical" alt="Repositories per language"/>
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=danahparis21&theme=radical" alt="Most committed language"/>
-
-<img src="https://streak-stats.demolab.com?user=danahparis21&theme=radical&hide_border=true" alt="GitHub streak"/>
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=danahparis21&bg_color=141321&color=ffb6c1&line=ff69b4&point=ffffff&area=true&hide_border=true" alt="Activity graph"/>
 
